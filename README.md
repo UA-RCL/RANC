@@ -1,6 +1,7 @@
 # RANC
 
 RANC is a full featured environment for experimentation with neuromorphic architectures. See https://ua-rcl.github.io/projects/ranc for more details.
+[![Collaboration Network](https://img.shields.io/badge/Collaboration_Network-Open_Neuromorphic-blue)](https://open-neuromorphic.org/neuromorphic-computing/)
 
 ## Sub-projects:
 
